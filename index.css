@@ -1,14 +1,46 @@
-body{
-  background-color: brown;
-  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+body {
+  text-align: center;
+  background-color: rgb(73, 72, 72);
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  color: rgb(250, 249, 249);
+  padding: 20px;
+  position: center;
 }
 
-h1{
-  color: white;
-  font-size: 20px;
+
+p {
+  font-weight: bold;
+  color: rgb(249, 249, 249)49;
+  font-size: larger;
+
 }
 
-p{
-  color: aquamarine;
-  font-size: 15px;
+label {
+  color: black;
+  font-style: normal;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+input {
+  padding: 10px;
+  width: 200px;
+  border-radius: 10px;
+  border-color: noon;
+  align-items: left;
+}
+
+
+button {
+  background-color: rgb(55, 55, 55);
+  color: rgb(248, 248, 248);
+  padding: 8px;
+  border-radius: 10px;
+  height: 40px;
+  width: 220px;
+  border-color: noon;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+button:hover{
+  background-color: aquamarine;
 }
